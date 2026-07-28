@@ -1,0 +1,12 @@
+console.log("Signers:", signers);
+console.log("Cantidad de signers:", signers.length);
+const signers = await ethers.getSigners();
+console.log("Signers:", signers);
+console.log("Cantidad de signers:", signers.length);
+const signers = await ethers.getSigners();
+console.log("Chain ID:", (await ethers.provider.getNetwork()).chainId);
+console.log("Balance:", ethers.formatEther(await ethers.provider.getBalance(signer.address)), "tBNB");
+console.log("Address:", signer.address);
+const [signer] = await ethers.getSigners();
+console.log(ethers.formatEther(await ethers.provider.getBalance(s.address)));
+const [s] = await ethers.getSigners();
